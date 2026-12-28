@@ -26,7 +26,7 @@ Generates dashboard card YAML for Claude to insert directly.
 
 ```
 lia battery card                       Native HA Markdown card
-lia battery card --mushroom            Mushroom variant (HACS required)
+lia battery card --mushroom            Mushroom variant (HACS required in Home Assistant 2026.11)
 lia battery card --exclude E1,E2       Exclude entities (phone, tablet etc.)
 lia battery card --todo <entity>       Todo list for purchases (default: todo.batterien_einkaufsliste)
 lia battery card --json                Card definition as JSON for Claude
